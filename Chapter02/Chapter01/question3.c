@@ -17,6 +17,12 @@ int main(){
 
     //S_IRWXU --> 0000700    /* RWX mask for owner */ from sys/stat.h
     int fd = open("hello_world.txt", O_RDWR | O_CREAT, S_IRWXU); //only O_CREAT need additional argument for file permission (S_IRWXU)
+    /*
+    mode_t mode = S_IRUSR | S_IWUSR;
+    int fildes = open("output.txt", O_CREAT | O_TRUNC | O_RDWR, mode);
     
+    */
+
     write(fd, "Hi! My name is Ali\n", 20);
+    close(fd);
 }

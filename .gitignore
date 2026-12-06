@@ -1,0 +1,10 @@
+# OS
+.DS_Store
+
+# Compiled binaries
+a.out
+Chapter03/demo
+
+# Course material (not my work)
+*.pdf
+University_Illinous_Specific_Guidelines.png

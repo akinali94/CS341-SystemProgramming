@@ -14,12 +14,16 @@ should look like this, for n= 3:
 void write_triangle(int n);
 int write(int fd, char *buf, int n);
 
+#define STDOUT_FILENO 1
+#define STDERR_FILENO 2
+//These are already defined on unistd.h
+
 void write_triangle(int n){
     for(int i=1; i <= n; i++){
         for(int j=1; j<=i; j++){
-            write(1, "*", 1);
+            write(STDERR_FILENO, "*", 1);
         }
-        write(1, "\n", 2);
+        write(STDERR_FILENO, "\n", 1);
     }
 }
 
